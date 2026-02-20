@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+python-dotenv
+openai
+scikit-learn
+pandas
+numpy
+python-multipart
+passlib[bcrypt]
+python-jose[cryptography]
+
+# LangChain & LangGraph
+langchain
+langchain-community
+langchain-openai
+langgraph
+faiss-cpu
